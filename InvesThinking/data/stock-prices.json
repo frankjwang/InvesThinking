@@ -1,20 +1,20 @@
 [
   {
-    "ticker": "MBLY",
-    "price": 4.53,
-    "change": -3.9319,
-    "updatedAt": "2026-12-15T19:53:30.085037Z"
-  },
-  {
     "ticker": "MXL",
-    "price": 43.44,
-    "change": 0.2337,
-    "updatedAt": "2026-12-15T19:53:30.368530Z"
+    "price": 43.07,
+    "change": -0.62,
+    "updatedAt": "2026-12-16T02:46:52.378384Z"
   },
   {
     "ticker": "VIRT",
-    "price": 50.09,
-    "change": -9.7477,
-    "updatedAt": "2026-12-15T19:53:30.637437Z"
+    "price": 49.65,
+    "change": -10.5405,
+    "updatedAt": "2026-12-16T02:46:52.533366Z"
+  },
+  {
+    "ticker": "MBLY",
+    "price": 4.45,
+    "change": -5.6303,
+    "updatedAt": "2026-12-16T02:46:52.677122Z"
   }
 ]
